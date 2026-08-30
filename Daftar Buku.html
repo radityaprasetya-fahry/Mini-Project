@@ -49,7 +49,50 @@
     </tbody>
   </table>
   <br>
-  <h3>Tambah Buku Baru</h3>
-  
+  <!-- Form Input Buku -->
+    <form action="" method="POST">
+    <table border="0" cellpadding="3">
+    <tr>
+    <td><label for="judul">Judul Buku:</label></td>
+    <td><input type="text" id="judul" name="judul" placeholder="Masukkan judul buku" maxlength="100" required></td>
+    </tr>
+    <tr>
+    <td><label for="penulis">Penulis:</label></td>
+    <td><input type="text" id="penulis" name="penulis" placeholder="Masukkan nama penulis" maxlength="70" required></td>
+    </tr>
+    <tr>
+    <td><label for="tahun">Tahun Terbit:</label></td>
+    <td><input type="number" id="tahun" name="tahun" placeholder="eg:2023" min="1000" max="2025" required></td>
+    </tr>
+    <tr>
+    <td><label for="halaman">Jumlah Halaman:</label></td>
+    <td><input type="number" id="halaman" name="halaman" placeholder="eg:300" min="1" required></td>
+    </tr>
+    <tr>
+        <td><label for="genre">Genre:</label></td>
+        <td>
+        <select id="genre" name="genre">
+        <option value="">Pilih Genre</option>
+        <option value="Filosofi">Filosofi</option>
+        <option value="Pengembangan Diri">Pengembangan Diri</option>
+        <option value="Horor">Horor</option>
+        </select>
+        </td>
+        </tr>
+        <tr>
+        <td></td>
+        <td><button type="submit">Tambahkan Buku</button></td>
+        </tr>
+        </table>
+    </form>
+    <br>
+    <h4>Syarat Penulisan pada Formulir:</h4>
+    <ul>
+        <li><strong>Judul Buku:</strong> Harus diisi. Maksimal 100 karakter.</li>
+        <li><strong>Penulis:</strong> Harus diisi. Nama lengkap penulis. Maksimal 70 karakter.</li>
+        <li><strong>Tahun Terbit:</strong> Harus diisi. Berupa angka tahun (eg:2023). Minimal tahun 1000, maksimal tahun saat ini 2025.</li>
+        <li><strong>Jumlah Halaman:</strong> Harus diisi. Berupa angka jumlah halaman. Minimal 1 halaman.</li>
+        <li><strong>Genre:</strong> Memilih salah satu dari pilihan genre yang tersedia.</li>
+    </ul>
 </body>
 </html>
